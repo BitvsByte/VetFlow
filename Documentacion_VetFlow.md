@@ -19,6 +19,12 @@ VetFlow es el sistema de gestión veterinaria desarrollado en este repositorio. 
 - Al terminar cada sesión de trabajo, **sin excepción**, se guardará y actualizará este archivo antes de cerrar.
 - De este modo se lleva un registro minucioso y trazable de la evolución del proyecto.
 
+### Norma 3 — Registro Inmediato de Bugs Importantes
+**Al resolver un bug relevante, preguntar si guardarlo en el archivo de documentación.**
+- Un bug se considera relevante si es crítico, afecta datos, produce comportamiento inesperado grave o costó tiempo significativo resolver.
+- Claude preguntará: "¿Guardamos este bug y su solución en el archivo de documentación?"
+- Solo se escribe tras confirmación del usuario.
+
 ---
 
 ## Registro de Sesiones
